@@ -1,0 +1,9 @@
+id,customer,region,amount,status
+101,Maya,West,240.00,paid
+102,Liam,East,85.00,paid
+103,Noah,,310.00,paid
+104,Maya,West,150.00,paid
+105,Aria,East,420.00,refunded
+106,Liam,East,195.00,paid
+107,Zoe,North,60.00,paid
+108,Aria,East,280.00,paid
